@@ -1,0 +1,8 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: eureka-server
+
+# Ajoutez ici des propriétés spécifiques à ce microservice si besoin
