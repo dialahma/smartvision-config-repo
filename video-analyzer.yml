@@ -1,12 +1,9 @@
-spring:
-  application:
-    name: video-analyzer
-  cloud:
-    config:
-      uri: http://config-server:8888
-
 server:
   port: 8082
+  
+spring:
+  application:
+    name: video-analyze
 
 eureka:
   client:

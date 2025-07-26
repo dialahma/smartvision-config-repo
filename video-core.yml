@@ -4,9 +4,6 @@ server:
 spring:
   application:
     name: video-core
-  cloud:
-    config:
-      uri: http://config-server:8888
 
 # Ajoutez ici des propriétés spécifiques à ce microservice si besoin
 eureka:
