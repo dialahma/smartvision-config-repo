@@ -4,5 +4,25 @@ server:
 spring:
   application:
     name: api-gateway
+  cloud:
+    config:
+      uri: http://config-server:8888
+  config:
+    import: optional:configserver:http://config-server:8888
+    
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka/
+      
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      enabled: true
 
-# Ajoutez ici des propriétés spécifiques à ce microservice si besoin

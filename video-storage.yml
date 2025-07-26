@@ -4,5 +4,24 @@ server:
 spring:
   application:
     name: video-storage
+  cloud:
+    config:
+      uri: http://config-server:8888
 
 # Ajoutez ici des propriétés spécifiques à ce microservice si besoin
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka/
+      
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      enabled: true
+
