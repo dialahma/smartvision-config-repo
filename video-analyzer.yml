@@ -1,22 +1,12 @@
-server:
-  port: 8082
-  
 spring:
   application:
-    name: video-analyze
-
-eureka:
-  client:
-    register-with-eureka: true
-    fetch-registry: true
-    service-url:
-      defaultZone: http://eureka-server:8761/eureka/
+    name: video-analyzer
 
 management:
   endpoints:
     web:
       exposure:
-        include: health,info
+        include: health,info,refresh
   endpoint:
     health:
       enabled: true

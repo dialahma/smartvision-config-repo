@@ -1,23 +1,12 @@
-server:
-  port: 8083
-
 spring:
   application:
     name: video-storage
-
-# Ajoutez ici des propriétés spécifiques à ce microservice si besoin
-eureka:
-  client:
-    register-with-eureka: true
-    fetch-registry: true
-    service-url:
-      defaultZone: http://eureka-server:8761/eureka/
       
 management:
   endpoints:
     web:
       exposure:
-        include: health,info
+        include: health,info,refresh
   endpoint:
     health:
       enabled: true
