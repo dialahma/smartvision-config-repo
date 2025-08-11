@@ -5,12 +5,28 @@ spring:
   application:
     name: video-analyzer
 
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka/
+
+logging:
+  level:
+    org.springframework.cloud: DEBUG
+    com.netflix: DEBUG
+          
+      
 management:
   endpoints:
     web:
       exposure:
-        include: health,info,refresh
+        include: "*"
   endpoint:
     health:
       enabled: true
-
+    refresh:
+      enabled: true
+    loggers:
+      enabled: true
