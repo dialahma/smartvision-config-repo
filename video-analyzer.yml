@@ -4,6 +4,8 @@ server:
 spring:
   application:
     name: video-analyzer
+  cache:
+    type: caffeine   # Boot sélectionnera CaffeineCacheManager automatiquement
 
 eureka:
   client:

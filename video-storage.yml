@@ -3,6 +3,8 @@ server:
 spring:
   application:
     name: video-storage
+  cache:
+    type: caffeine   # Boot sélectionnera CaffeineCacheManager automatiquement
     
 eureka:
   client:
